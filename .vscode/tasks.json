@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar e rodar OpenGL",
+      "type": "shell",
+      "command": "clang++ \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}\" -framework OpenGL -framework GLUT -Wno-deprecated-declarations && \"${fileDirname}/${fileBasenameNoExtension}\"",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
